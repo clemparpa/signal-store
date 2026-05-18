@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & ideas
+    url: https://github.com/clemparpa/signal-store/discussions
+    about: Open a GitHub Discussion for questions, ideas, or show-and-tell.
+  - name: Report a security vulnerability
+    url: https://github.com/clemparpa/signal-store/security/advisories/new
+    about: Use GitHub Private Vulnerability Reporting — please do not open a public issue.

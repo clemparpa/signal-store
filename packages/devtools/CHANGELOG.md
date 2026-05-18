@@ -1,5 +1,12 @@
 # @fluch/signal-store-devtools
 
+## 1.1.1
+
+### Patch Changes
+
+- Updated dependencies [45e220b]
+  - @fluch/signal-store@1.1.1
+
 ## 1.1.0
 
 ### Patch Changes
